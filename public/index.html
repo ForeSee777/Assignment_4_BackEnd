@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Clothing Store Admin</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+        .form-group { margin-bottom: 1rem; }
+        label { display: block; margin-bottom: .5rem; font-weight: bold; }
+        input, select { width: 100%; padding: 8px; margin-bottom: 5px; }
+        button { padding: 10px 20px; background-color: #28a745; color: white; border: none; cursor: pointer; }
+        button:hover { background-color: #218838; }
+        .product-card { border: 1px solid #ddd; padding: 1rem; margin-bottom: 1rem; border-radius: 5px; background: #f9f9f9; }
+        .delete-btn { background-color: #dc3545; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <h1> Clothing Store Inventory</h1>
+
+    <div style="background: #eee; padding: 20px; border-radius: 8px;">
+        <h2>Add New Item</h2>
+        <form id="productForm">
+            <div class="form-group">
+                <label>Product Name:</label>
+                <input type="text" id="name" required placeholder="e.g. Denim Jacket">
+            </div>
+            <div class="form-group">
+                <label>Price ($):</label>
+                <input type="number" id="price" required placeholder="e.g. 49.99">
+            </div>
+            <div class="form-group">
+                <label>Category:</label>
+                <select id="category">
+                    <option value="Men">Men</option>
+                    <option value="Women">Women</option>
+                    <option value="Accessories">Accessories</option>
+                    <option value="Shoes">Shoes</option>
+                    <option value="Unisex">Unisex</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Size:</label>
+                <input type="text" id="size" placeholder="e.g. M, L, XL">
+            </div>
+            <button type="submit">Add Product</button>
+        </form>
+    </div>
+
+    <hr>
+
+    <h2>Current Inventory</h2>
+    <div id="productList">Loading products...</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
